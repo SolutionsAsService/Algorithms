@@ -204,7 +204,6 @@ svg text { font-family: var(--sans); }
   .tile-title { font-size: 12px; } .tile-fig { font-size: 16px; } .wide .tile-fig { font-size: 20px; }
   .tile-line { font-size: 12px; line-height: 1.3; }
   .tile-line .long { display: none; } .tile-line .short { display: inline; }
-  .lede-more { display: none; }
   .tile-go { display: none; }
 }
 .verified { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; margin: 14px 0 0; font-size: 14px; color: var(--ink2); }
@@ -227,3 +226,4 @@ table.dtable.sbox th, table.dtable.sbox td { padding: 3px 5px; }
 .srch-btn { display: none; }
 @media (max-width: 1000px) { .srch-btn { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding: 0 12px; margin-left: auto; background: var(--surface2); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; font: inherit; font-weight: 600; cursor: pointer; } .srch-btn + .menu-btn { margin-left: 8px; } }
 @media (max-width: 1000px) { .top { flex-wrap: nowrap; gap: 8px; } .brand { margin-right: 0; } .srch-btn { margin-left: auto; } .srch-btn + .menu-btn { margin-left: 0; } }
+.toy-note { margin: 10px 0 0; font-size: 14px; color: var(--ink2); }

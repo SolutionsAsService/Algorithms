@@ -12,7 +12,7 @@ const SITE = "https://algorithms.shadw.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { default: "Algorithm Atlas: an interactive algorithm and cryptography laboratory", template: "%s · Algorithm Atlas" },
+  title: { default: "Algorithm Atlas", template: "%s · Algorithm Atlas" },
   description: "Run, edit and inspect real algorithms: sorting, graphs, number theory, RSA, AES and ML-KEM, checked against published test vectors.",
   icons: { icon: "/favicon.svg" },
   openGraph: { title: "Algorithm Atlas", description: "An interactive laboratory for algorithms, mathematics and cryptography.", url: SITE, images: [{ url: `${SITE}/og.png`, width: 1200, height: 630 }], type: "website" },

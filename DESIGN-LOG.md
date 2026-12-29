@@ -226,3 +226,12 @@ Carry-forward:
 - Not tested: a real phone or touch use, a screen reader, forced-colors rendering, browsers other than Chromium, the live site at `algorithms.shadw.app`.
 - The ML-KEM parameter sizes and the status dates on the cryptography pages are from memory; Cairo found no conflict with what he knows, but nothing was fetched.
 - The run is not in the DADA ledger and the DADA repository was not updated.
+
+## 8. Polish run, 2026-12-29 (owner feedback: "title text not a double idea comma thing")
+
+Run type: Polish, cost lean, no panel (one measured copy change, so no round was convened; this is logged as unjudged).
+- The home heading "How algorithms work, and how cryptography keeps its promises" joined two ideas with a comma. It is now "Algorithms you can run and step through". The lede says what is on the site in one plain sentence.
+- The default document title "Algorithm Atlas: an interactive algorithm and cryptography laboratory" is now "Algorithm Atlas".
+- The toy-cryptography notice no longer disappears on phones: it sits under the poster at every width, so the earlier gap (hero hidden on phone) is closed.
+- Measured after the edit: poster bottom edge 696 px at 1280×800 and 729 px at 375×812; no sideways scroll; axe 0 findings on 17 pages in both modes at both sizes; 75 of 75 functional assertions; 488 engine checks.
+- Still open from R1: desktop header search, hue grouping, lab counter weights. Nothing here was re-judged by a seat.

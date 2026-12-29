@@ -11,9 +11,10 @@ export default function Home() {
   return (
     <div className="wrap">
       <section className="hero" aria-labelledby="t">
-        <h1 id="t">How algorithms work, and how cryptography keeps its promises</h1>
-        <p className="lede">{ALGORITHMS.length} algorithms you can run, step through and change. <span className="lede-more"> The cryptography labs use small numbers and a toy lattice scheme to show the method; none of it protects anything.</span></p>
+        <h1 id="t">Algorithms you can run and step through</h1>
+        <p className="lede">{ALGORITHMS.length} algorithms from sorting to cryptography. Each has its mathematics, its code and a lab where you change the input.</p>
         <Poster f={f} />
+        <p className="note toy-note">The cryptography labs use small numbers and a toy lattice scheme. They show the method and protect nothing.</p>
         <p className="verified"><span>Every build runs <b>{verify.checks}</b> checks of the algorithms against known answers, including the AES test vectors in FIPS 197, and stops if one fails.</span><Link href="/about#accuracy">What is and is not checked</Link></p>
       </section>
 
