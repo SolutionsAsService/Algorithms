@@ -1,0 +1,1747 @@
+I'd build this as an interactive **Algorithm Atlas**: a comprehensive learning and experimentation platform covering everything from fundamental computer science algorithms to advanced cryptography, post-quantum cryptography, and mathematical optimization.
+
+The important distinction is that this shouldn't just be a website explaining algorithms. It should let people **inspect, manipulate, modify, visualize, and experiment with the actual mathematics behind them.**
+
+I'd choose **Next.js 16 + TypeScript + React**. It has an excellent ecosystem for interactive mathematical interfaces, documentation, visualization, and browser-based computation.
+
+Below is the master prompt I'd give Claude Code or another development agent.
+
+# ALGORITHM ATLAS
+## Master Development Prompt & Product Design Specification
+
+**Project:** Algorithm Atlas  
+**Type:** Interactive Algorithm Encyclopedia, Mathematical Laboratory & Computer Science Learning Platform  
+**Primary Framework:** Next.js 16  
+**Language:** TypeScript  
+**UI:** React + Tailwind CSS + shadcn/ui  
+**Rendering:** KaTeX / MathJax  
+**Visualization:** D3.js + React Flow  
+**Computation:** Web Workers + WebAssembly  
+**Target:** Desktop-first, responsive web application
+
+---
+
+# 1. PROJECT VISION
+
+Build a comprehensive, interactive educational platform dedicated to algorithms, computational mathematics, cryptography, data structures, optimization, and post-quantum cryptographic systems.
+
+The platform should function as a combination of:
+
+- An encyclopedia of algorithms.
+- An interactive mathematics textbook.
+- A computational experimentation environment.
+- A visual algorithm simulator.
+- A cryptography research and learning laboratory.
+- An educational resource for computer science students and engineers.
+
+The central concept is that algorithms should not simply be described. Their underlying mechanics should be exposed.
+
+Users should be able to explore an algorithm, understand its mathematical foundations, inspect its individual steps, manipulate its variables, modify its equations, and observe how those changes affect its behavior.
+
+For example, someone studying RSA should be able to:
+1. Understand the mathematical foundations.
+2. Explore prime numbers and modular arithmetic.
+3. Generate example primes.
+4. Modify the mathematical inputs.
+5. Calculate public and private keys.
+6. Observe encryption and decryption.
+7. Experiment with different key sizes.
+8. Understand the computational complexity.
+9. Compare RSA with elliptic curve cryptography and post-quantum alternatives.
+
+The same approach should apply throughout the platform.
+
+**Core philosophy: Don't just explain the algorithm. Expose the algorithm.**
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Use the following architecture.
+
+## Frontend
+
+- Next.js 16 (App Router)
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Lucide React icons
+
+## Mathematics
+
+- KaTeX for mathematical rendering.
+- MathJax for advanced mathematical notation where necessary.
+- MathLive for editable mathematical expressions.
+- mathjs for numerical calculations.
+- nerdamer for symbolic mathematics where appropriate.
+
+## Visualization
+
+- D3.js for custom algorithm visualizations.
+- React Flow for algorithm flowcharts and computational graphs.
+- Plotly.js for mathematical plotting.
+- HTML Canvas for high-performance simulations.
+- Three.js for optional 3D mathematical visualizations.
+
+## Computation
+
+- Web Workers for CPU-intensive browser operations.
+- WebAssembly for performance-intensive computations.
+- Rust/WASM modules for selected algorithm implementations.
+- TypeScript implementations for educational algorithms.
+
+## Backend
+
+Initially, make the majority of the platform client-side.
+
+Use:
+- Next.js Server Components where appropriate.
+- API routes for server-side functionality.
+- PostgreSQL if user accounts or saved experiments are introduced.
+- Supabase as an optional authentication and persistence provider.
+
+Avoid unnecessary backend complexity.
+
+The educational laboratory should work without requiring an account.
+
+---
+
+# 3. VISUAL DESIGN SYSTEM
+
+Create a sophisticated technical research aesthetic.
+
+The website should feel like a combination of:
+- A mathematical research laboratory.
+- An advanced engineering reference.
+- A modern scientific computing environment.
+- A professional computer science encyclopedia.
+
+## Design Direction
+
+Use a dark-first interface.
+
+Primary colors:
+- Background: Deep charcoal / near-black.
+- Secondary surfaces: Dark slate.
+- Primary accent: Electric cyan.
+- Secondary accent: Muted violet.
+- Mathematical highlights: Green.
+- Warnings: Amber.
+- Errors: Muted red.
+
+Typography:
+- Inter for general UI.
+- JetBrains Mono for code and numerical values.
+- Mathematical notation rendered using KaTeX.
+
+## Layout
+
+Desktop layout:
+
+LEFT SIDEBAR
+- Navigation.
+- Algorithm categories.
+- Expandable subcategories.
+- Search.
+- Recently viewed algorithms.
+
+MAIN CONTENT
+- Algorithm introduction.
+- Mathematical explanation.
+- Interactive equations.
+- Visualizations.
+- Examples.
+
+RIGHT SIDEBAR
+- Table of contents.
+- Complexity information.
+- Related algorithms.
+- Mathematical prerequisites.
+- Quick navigation.
+
+The interface should be information-dense without becoming cluttered.
+
+Use collapsible panels, tabs, interactive cards, resizable workspaces, and contextual explanations.
+
+---
+
+# 4. WEBSITE INFORMATION ARCHITECTURE
+
+Build the following primary sections.
+
+## 4.1 Home — Algorithm Atlas
+
+The homepage should provide an overview of the entire algorithm landscape.
+
+Include:
+
+- Global search.
+- Featured algorithms.
+- Recently added algorithms.
+- Algorithm category explorer.
+- Interactive mathematical demonstrations.
+- Popular algorithms.
+- Learning paths.
+- Complexity reference.
+- Featured cryptography laboratory.
+- Post-quantum cryptography section.
+
+Create a visual category map showing relationships between different fields of computer science.
+
+Example:
+
+Computer Science
+├── Algorithms
+│   ├── Sorting
+│   ├── Searching
+│   ├── Graph Theory
+│   ├── Optimization
+│   └── String Processing
+│
+├── Mathematics
+│   ├── Number Theory
+│   ├── Linear Algebra
+│   ├── Discrete Mathematics
+│   ├── Probability
+│   └── Numerical Methods
+│
+├── Cryptography
+│   ├── Symmetric Cryptography
+│   ├── Asymmetric Cryptography
+│   ├── Hash Functions
+│   ├── Digital Signatures
+│   └── Key Exchange
+│
+├── Post-Quantum Cryptography
+│   ├── Lattice-Based
+│   ├── Hash-Based
+│   ├── Code-Based
+│   ├── Multivariate
+│   └── Isogeny-Based Research
+│
+└── Advanced Computing
+    ├── Distributed Algorithms
+    ├── Consensus
+    ├── Machine Learning
+    ├── Compression
+    └── Optimization
+
+---
+
+# 5. FUNDAMENTAL ALGORITHMS
+
+Create a dedicated encyclopedia for foundational computer science algorithms.
+
+Every algorithm must have its own page.
+
+## 5.1 Sorting Algorithms
+
+Include:
+
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+- Merge Sort
+- Quick Sort
+- Heap Sort
+- Shell Sort
+- Counting Sort
+- Radix Sort
+- Bucket Sort
+- TimSort
+- IntroSort
+- Tree Sort
+- Comb Sort
+- Cocktail Shaker Sort
+- Bitonic Sort
+
+Each page should include:
+
+1. Historical background.
+2. What problem the algorithm solves.
+3. Mathematical explanation.
+4. Step-by-step execution.
+5. Pseudocode.
+6. TypeScript implementation.
+7. Interactive visualization.
+8. Time complexity.
+9. Space complexity.
+10. Advantages and disadvantages.
+11. Practical applications.
+12. Related algorithms.
+
+### Interactive Sorting Laboratory
+
+Allow users to:
+- Generate random arrays.
+- Enter custom arrays.
+- Change array size.
+- Adjust animation speed.
+- Pause and step through execution.
+- Highlight comparisons.
+- Highlight swaps.
+- Observe memory operations where applicable.
+- Compare multiple sorting algorithms.
+
+Display:
+- Comparisons.
+- Swaps.
+- Array accesses.
+- Execution time.
+- Memory usage estimates.
+
+Allow users to run multiple algorithms against identical datasets.
+
+---
+
+## 5.2 Searching Algorithms
+
+Include:
+
+- Linear Search
+- Binary Search
+- Jump Search
+- Interpolation Search
+- Exponential Search
+- Fibonacci Search
+- Ternary Search
+- Hash Table Lookup
+- Breadth-First Search
+- Depth-First Search
+- A* Search
+
+Include interactive visualizations of search spaces, trees, graphs, and traversal paths.
+
+Allow users to change the dataset and observe how the algorithms behave.
+
+---
+
+## 5.3 Graph Algorithms
+
+Create a dedicated graph theory section.
+
+Include:
+
+- BFS
+- DFS
+- Dijkstra's Algorithm
+- Bellman-Ford
+- Floyd-Warshall
+- A*
+- Kruskal's Algorithm
+- Prim's Algorithm
+- Topological Sorting
+- Tarjan's Algorithm
+- Kosaraju's Algorithm
+- Ford-Fulkerson
+- Edmonds-Karp
+- PageRank
+- Minimum Spanning Trees
+- Maximum Flow
+- Strongly Connected Components
+
+### Graph Laboratory
+
+Build a visual graph editor.
+
+Users should be able to:
+
+- Create nodes.
+- Connect nodes.
+- Remove edges.
+- Assign weights.
+- Change graph direction.
+- Generate random graphs.
+- Import graph definitions.
+- Run algorithms.
+- Observe traversal order.
+- Highlight shortest paths.
+- Visualize spanning trees.
+- Observe flow networks.
+
+Provide live mathematical explanations of what is happening.
+
+---
+
+## 5.4 Data Structures
+
+Build an interactive data structures encyclopedia.
+
+Include:
+
+- Arrays
+- Linked Lists
+- Doubly Linked Lists
+- Stacks
+- Queues
+- Priority Queues
+- Hash Tables
+- Binary Trees
+- Binary Search Trees
+- AVL Trees
+- Red-Black Trees
+- B-Trees
+- B+ Trees
+- Heaps
+- Tries
+- Graphs
+- Disjoint Set Union
+- Bloom Filters
+- Skip Lists
+- Segment Trees
+- Fenwick Trees
+- Merkle Trees
+
+Every structure should have:
+- Visual representation.
+- Insertion demonstration.
+- Deletion demonstration.
+- Search demonstration.
+- Memory layout explanation.
+- Complexity table.
+- Code implementation.
+
+---
+
+# 6. MATHEMATICAL FOUNDATIONS
+
+This is one of the most important areas of the platform.
+
+Create a complete mathematics reference that supports the other algorithm categories.
+
+## Categories
+
+### Number Theory
+
+- Prime Numbers
+- Prime Factorization
+- Greatest Common Divisor
+- Euclidean Algorithm
+- Extended Euclidean Algorithm
+- Modular Arithmetic
+- Modular Exponentiation
+- Chinese Remainder Theorem
+- Euler's Totient Function
+- Fermat's Little Theorem
+- Euler's Theorem
+- Discrete Logarithms
+- Primitive Roots
+- Quadratic Residues
+
+### Linear Algebra
+
+- Vectors
+- Matrices
+- Matrix Multiplication
+- Matrix Inversion
+- Determinants
+- Eigenvalues
+- Eigenvectors
+- Matrix Decomposition
+- Gaussian Elimination
+- LU Decomposition
+- QR Decomposition
+- Singular Value Decomposition
+
+### Discrete Mathematics
+
+- Sets
+- Relations
+- Functions
+- Combinatorics
+- Permutations
+- Combinations
+- Recurrence Relations
+- Boolean Algebra
+- Logic
+- Graph Theory
+- Probability
+
+### Calculus and Optimization
+
+- Derivatives
+- Integrals
+- Gradient Descent
+- Newton's Method
+- Convex Optimization
+- Linear Programming
+- Dynamic Programming
+
+### Information Theory
+
+- Entropy
+- Conditional Entropy
+- Mutual Information
+- Shannon's Source Coding Theorem
+- Huffman Coding
+- Error Correction
+- Channel Capacity
+
+## Interactive Mathematics Engine
+
+Build a reusable mathematical expression editor.
+
+Users should be able to:
+
+1. View an equation.
+2. Select individual variables.
+3. Edit numerical values.
+4. Modify coefficients.
+5. Replace variables.
+6. Change input matrices.
+7. Recalculate results.
+8. Visualize outputs.
+9. Compare original and modified equations.
+10. Export expressions.
+
+Use MathLive for editable mathematical notation.
+
+Every mathematical expression should have:
+- Rendered equation.
+- Plain-text representation.
+- Variable definitions.
+- Editable inputs.
+- Calculation engine.
+- Worked example.
+- Explanation of the result.
+
+For supported expressions, provide symbolic manipulation.
+
+Examples:
+
+Original:
+
+f(x) = ax² + bx + c
+
+User changes:
+
+a = 2
+b = 3
+c = 1
+
+The interface recalculates the expression and plots the resulting function.
+
+Do the same for number theory, matrices, cryptographic equations, and other mathematical systems.
+
+**Important:** Never make equations decorative. Wherever practical, connect the displayed mathematics to an actual executable calculation.
+
+---
+
+# 7. CRYPTOGRAPHY ENCYCLOPEDIA
+
+Create a major section dedicated to cryptographic algorithms.
+
+Separate historical, currently deployed, and emerging algorithms.
+
+## 7.1 Symmetric Cryptography
+
+Include:
+
+- AES
+- DES
+- 3DES
+- ChaCha20
+- Salsa20
+- Twofish
+- Serpent
+- Blowfish
+- IDEA
+- Camellia
+- RC4 (historical and insecure)
+
+For each algorithm explain:
+
+- Core design.
+- Block or stream structure.
+- Key sizes.
+- Rounds.
+- Internal operations.
+- Mathematical foundations.
+- Security properties.
+- Known weaknesses.
+- Modern applications.
+
+### AES Interactive Laboratory
+
+This should be one of the flagship interactive demonstrations.
+
+Build a visual AES laboratory.
+
+Show:
+
+- Input plaintext.
+- Key expansion.
+- Initial AddRoundKey.
+- SubBytes.
+- ShiftRows.
+- MixColumns.
+- AddRoundKey.
+- Final round.
+- Output ciphertext.
+
+Allow users to inspect the 4×4 state matrix.
+
+Users should be able to:
+- Change plaintext.
+- Change key.
+- Inspect individual bytes.
+- Step through rounds.
+- Examine intermediate states.
+- Inspect the S-box.
+- Explore finite field arithmetic.
+- Modify example inputs.
+
+Explain GF(2^8) arithmetic.
+
+---
+
+## 7.2 Asymmetric Cryptography
+
+Include:
+
+- RSA
+- Diffie-Hellman
+- Elliptic Curve Diffie-Hellman
+- Elliptic Curve Cryptography
+- ECDSA
+- EdDSA
+- ElGamal
+- DSA
+- Schnorr Signatures
+- Paillier Cryptosystem
+
+### RSA Laboratory
+
+Allow users to experiment with:
+
+- Prime selection.
+- Prime multiplication.
+- Euler's totient.
+- Public exponent.
+- Private exponent.
+- Modular exponentiation.
+- Encryption.
+- Decryption.
+- Signature generation.
+- Signature verification.
+
+Use small educational values for transparent calculations.
+
+Explain why toy examples are insecure.
+
+### Elliptic Curve Laboratory
+
+Visualize elliptic curves.
+
+Show:
+
+- Curve equations.
+- Points on curves.
+- Point addition.
+- Point doubling.
+- Scalar multiplication.
+- Generator points.
+- Public and private keys.
+- ECDH key exchange.
+
+Allow users to manipulate curve parameters within supported educational examples.
+
+---
+
+## 7.3 Hash Functions
+
+Include:
+
+- MD5
+- SHA-1
+- SHA-2
+- SHA-3
+- BLAKE2
+- BLAKE3
+- Keccak
+- RIPEMD-160
+- Argon2
+- scrypt
+- bcrypt
+- PBKDF2
+
+Explain:
+
+- Compression functions.
+- Padding.
+- Message schedules.
+- Sponge construction.
+- Merkle-Damgård construction.
+- Avalanche effect.
+- Collision resistance.
+- Preimage resistance.
+- Second-preimage resistance.
+
+### Hash Laboratory
+
+Users can enter text and observe:
+
+- Input bytes.
+- Encoding.
+- Padding.
+- Internal state where feasible.
+- Final digest.
+- Output length.
+
+Compare multiple hash functions using the same input.
+
+Provide a visualization of how a one-character modification changes the resulting digest.
+
+Clearly distinguish cryptographic hashes from password hashing and key derivation functions.
+
+---
+
+# 8. POST-QUANTUM CRYPTOGRAPHY LABORATORY
+
+This should be a major flagship section.
+
+The goal is to explain how cryptography is changing in response to quantum computing.
+
+Create dedicated pages for each major post-quantum cryptographic family.
+
+Organize the section by mathematical foundation rather than just listing algorithms.
+
+## 8.1 Lattice-Based Cryptography
+
+Include:
+
+- Learning With Errors (LWE)
+- Ring Learning With Errors (Ring-LWE)
+- Module Learning With Errors (Module-LWE)
+- Short Integer Solution (SIS)
+- Module-SIS
+- NTRU
+- Module Lattice Cryptography
+
+Standardized algorithms to cover:
+
+- ML-KEM (FIPS 203)
+- ML-DSA (FIPS 204)
+- FN-DSA (FIPS 206, when finalized and applicable)
+
+### ML-KEM Laboratory
+
+Create a comprehensive interactive explanation of Module-Lattice-Based Key Encapsulation.
+
+Cover:
+
+1. Polynomial rings.
+2. Modular polynomial arithmetic.
+3. Polynomial multiplication.
+4. Matrix-vector operations.
+5. Sampling noise.
+6. Module-LWE.
+7. Key generation.
+8. Encapsulation.
+9. Decapsulation.
+10. Shared secret derivation.
+
+Show the mathematical structure.
+
+For example:
+
+R_q = Z_q[X] / (X^n + 1)
+
+Explain each component.
+
+Provide an editable polynomial laboratory.
+
+Users should be able to:
+
+- Modify polynomial coefficients.
+- Change example parameters.
+- Perform polynomial addition.
+- Perform polynomial multiplication.
+- Apply modular reduction.
+- Inspect intermediate vectors.
+- Visualize noise.
+- Explore matrix-vector multiplication.
+
+Use small educational parameters where appropriate.
+
+Do not imply that reduced educational parameters provide cryptographic security.
+
+### ML-DSA Laboratory
+
+Explain:
+
+- Fiat-Shamir with Aborts.
+- Module-LWE.
+- Module-SIS.
+- Polynomial vectors.
+- Public and private key structures.
+- Signing.
+- Verification.
+- Rejection sampling.
+
+Provide an interactive signature workflow.
+
+### FN-DSA Laboratory
+
+Explain:
+
+- NTRU lattices.
+- Short basis structures.
+- Gaussian sampling.
+- Lattice-based signatures.
+- Signing.
+- Verification.
+
+Clearly explain the distinction between FN-DSA and ML-DSA.
+
+---
+
+## 8.2 Hash-Based Cryptography
+
+Include:
+
+- Merkle Signatures
+- XMSS
+- XMSS-MT
+- LMS
+- HSS
+- SPHINCS+
+- SLH-DSA
+
+Explain:
+
+- Merkle trees.
+- One-time signatures.
+- Winternitz signatures.
+- Authentication paths.
+- Tree heights.
+- Hypertrees.
+- Stateless versus stateful signatures.
+
+### Interactive Merkle Tree Laboratory
+
+Build a visual Merkle tree editor.
+
+Users can:
+
+- Add leaves.
+- Change leaf data.
+- Observe hash propagation.
+- Inspect parent nodes.
+- Generate authentication paths.
+- Verify membership proofs.
+- Compare tree heights.
+- Explore proof sizes.
+
+### SLH-DSA Laboratory
+
+Explain how stateless hash-based signatures combine multiple hash-based structures.
+
+Show the high-level signing and verification architecture.
+
+Distinguish SLH-DSA from stateful hash-based signature systems.
+
+---
+
+## 8.3 Code-Based Cryptography
+
+Include:
+
+- McEliece
+- Niederreiter
+- Classic McEliece
+- BIKE
+- HQC
+- Syndrome Decoding
+
+Explain:
+
+- Error-correcting codes.
+- Generator matrices.
+- Parity-check matrices.
+- Error vectors.
+- Syndrome calculations.
+- Decoding.
+- Goppa codes.
+- Quasi-cyclic codes.
+
+### Code-Based Cryptography Laboratory
+
+Allow users to:
+
+- Generate simple binary matrices.
+- Explore parity-check matrices.
+- Introduce transmission errors.
+- Calculate syndromes.
+- Demonstrate error correction.
+- Visualize decoding.
+
+Use educational toy parameters.
+
+Explain the relationship between coding theory and cryptographic security.
+
+---
+
+## 8.4 Multivariate Cryptography
+
+Include:
+
+- Multivariate Quadratic Cryptography.
+- MQ Problems.
+- UOV.
+- Rainbow (historical, broken).
+- Hidden Field Equations.
+- Oil and Vinegar Schemes.
+
+Explain systems of polynomial equations over finite fields.
+
+Create a multivariate equation editor.
+
+Allow users to:
+- Construct polynomial systems.
+- Modify coefficients.
+- Change finite fields.
+- Evaluate equations.
+- Visualize small solution spaces.
+- Explore the difficulty of solving larger systems.
+
+Clearly distinguish historical research from currently standardized cryptography.
+
+---
+
+## 8.5 Isogeny-Based Cryptography
+
+Include:
+
+- Supersingular Isogeny Graphs.
+- Elliptic Curve Isogenies.
+- SIDH.
+- SIKE.
+
+Explain the mathematical foundations and historical research.
+
+Explicitly mark SIDH and SIKE as broken and unsuitable for secure deployment.
+
+Do not present obsolete systems as current recommendations.
+
+---
+
+# 9. QUANTUM COMPUTING AND CRYPTOGRAPHIC SECURITY
+
+Create a dedicated section connecting quantum algorithms with classical and post-quantum cryptography.
+
+Include:
+
+- Shor's Algorithm.
+- Grover's Algorithm.
+- Quantum Fourier Transform.
+- Quantum Phase Estimation.
+- Quantum Search.
+- Quantum Complexity.
+
+Explain the impact of quantum algorithms on:
+
+- RSA.
+- Diffie-Hellman.
+- Elliptic Curve Cryptography.
+- AES.
+- SHA-2.
+- SHA-3.
+
+### Shor's Algorithm Laboratory
+
+Create a simplified educational visualization.
+
+Explain:
+
+- Period finding.
+- Modular exponentiation.
+- Quantum Fourier Transform.
+- Continued fractions.
+- Factor extraction.
+
+### Grover's Algorithm Laboratory
+
+Visualize the search process.
+
+Show amplitude amplification and explain why the number of queries scales approximately with the square root of the search space.
+
+Include an interactive comparison between classical and quantum search.
+
+---
+
+# 10. ALGORITHM COMPLEXITY EXPLORER
+
+Build a complete complexity reference.
+
+Include:
+
+- Big O.
+- Big Omega.
+- Big Theta.
+- Little o.
+- Little omega.
+- Amortized Complexity.
+- Average Case.
+- Worst Case.
+- Best Case.
+- Time Complexity.
+- Space Complexity.
+
+Common growth functions:
+
+- O(1)
+- O(log n)
+- O(n)
+- O(n log n)
+- O(n²)
+- O(n³)
+- O(2^n)
+- O(n!)
+- O(n^k)
+
+### Interactive Complexity Plotter
+
+Allow users to:
+
+- Select complexity functions.
+- Change input size.
+- Compare multiple functions.
+- Inspect numerical values.
+- Switch between linear and logarithmic scales.
+- View asymptotic growth.
+
+Display a comparison table.
+
+Explain what each complexity means in practical terms.
+
+---
+
+# 11. ALGORITHM COMPARISON ENGINE
+
+Build a unified comparison system.
+
+Users should be able to select two or more algorithms and compare:
+
+- Mathematical foundations.
+- Computational complexity.
+- Memory requirements.
+- Input requirements.
+- Output properties.
+- Security assumptions.
+- Advantages.
+- Limitations.
+- Real-world use cases.
+
+Examples:
+
+AES vs ChaCha20
+
+RSA vs ECDSA
+
+ECDH vs ML-KEM
+
+ECDSA vs ML-DSA
+
+ML-DSA vs SLH-DSA
+
+SHA-256 vs SHA-3
+
+Dijkstra vs A*
+
+Merge Sort vs Quick Sort
+
+Use consistent comparison tables and visualizations.
+
+Clearly distinguish theoretical complexity, implementation benchmarks, and security estimates.
+
+---
+
+# 12. INTERACTIVE ALGORITHM PLAYGROUND
+
+Create a dedicated `/playground` section.
+
+This is where users can experiment independently.
+
+## Features
+
+### Code Editor
+
+Provide:
+- Syntax highlighting.
+- TypeScript.
+- JavaScript.
+- Python (optional, through a controlled execution environment).
+- Example templates.
+- Reset functionality.
+- Run functionality.
+
+### Mathematical Editor
+
+Provide:
+- Editable equations.
+- Variable substitution.
+- Matrix editor.
+- Polynomial editor.
+- Finite field calculations.
+- Modular arithmetic calculator.
+
+### Visualization Workspace
+
+Allow users to connect:
+
+- Inputs.
+- Mathematical operations.
+- Algorithm steps.
+- Outputs.
+
+Provide a node-based workflow editor.
+
+### Experiment Management
+
+Allow users to:
+- Save experiments locally.
+- Export JSON.
+- Import JSON.
+- Download results.
+- Share experiment configurations.
+
+Avoid executing arbitrary user code on the server.
+
+Use isolated execution environments for code execution.
+
+---
+
+# 13. ALGORITHM PAGE TEMPLATE
+
+Every algorithm must use a consistent page structure.
+
+Example:
+
+`/algorithms/sorting/quick-sort`
+
+Page layout:
+
+## Header
+
+- Algorithm name.
+- Category.
+- Difficulty.
+- Historical attribution.
+- Related algorithms.
+- Tags.
+
+## Overview
+
+Explain what the algorithm does and why it exists.
+
+## Mathematical Foundations
+
+Display relevant equations.
+
+Explain every variable.
+
+## How It Works
+
+Provide a numbered explanation.
+
+## Interactive Demonstration
+
+Show the algorithm in operation.
+
+## Editable Mathematics
+
+Expose the mathematical expressions.
+
+## Pseudocode
+
+Provide readable pseudocode.
+
+## Implementations
+
+Provide TypeScript implementation and optional additional languages.
+
+## Complexity Analysis
+
+Display:
+- Best case.
+- Average case.
+- Worst case.
+- Space complexity.
+
+## Applications
+
+Explain real-world uses.
+
+## Limitations
+
+Discuss tradeoffs and failure cases.
+
+## Related Concepts
+
+Connect to other algorithms and mathematical prerequisites.
+
+## References
+
+Provide reliable academic papers, standards, and documentation.
+
+---
+
+# 14. LEARNING PATHS
+
+Create guided learning paths.
+
+Examples:
+
+### Computer Science Foundations
+
+1. Basic mathematics.
+2. Data structures.
+3. Sorting.
+4. Searching.
+5. Graph algorithms.
+6. Complexity analysis.
+7. Dynamic programming.
+
+### Cryptography Foundations
+
+1. Number theory.
+2. Modular arithmetic.
+3. Symmetric cryptography.
+4. Hash functions.
+5. RSA.
+6. Elliptic curves.
+7. Digital signatures.
+8. Key exchange.
+
+### Post-Quantum Cryptography
+
+1. Quantum computing foundations.
+2. Lattice mathematics.
+3. Learning With Errors.
+4. Module-LWE.
+5. ML-KEM.
+6. Module-SIS.
+7. ML-DSA.
+8. Hash-based signatures.
+9. SLH-DSA.
+10. Hybrid cryptographic systems.
+
+### Advanced Mathematics
+
+1. Linear algebra.
+2. Abstract algebra.
+3. Finite fields.
+4. Number theory.
+5. Probability.
+6. Computational complexity.
+
+Each path should include:
+- Prerequisites.
+- Difficulty.
+- Estimated learning time.
+- Lessons.
+- Interactive exercises.
+- Knowledge checks.
+- Completion tracking.
+
+---
+
+# 15. SEARCH AND KNOWLEDGE GRAPH
+
+Implement a powerful search system.
+
+Search should index:
+
+- Algorithm names.
+- Mathematical equations.
+- Variables.
+- Acronyms.
+- Cryptographic standards.
+- Mathematical concepts.
+- Related algorithms.
+- Applications.
+
+Examples:
+
+Searching for `Module-LWE` should surface:
+- ML-KEM.
+- ML-DSA.
+- Lattice cryptography.
+- Polynomial rings.
+- Learning With Errors.
+- Related mathematical concepts.
+
+Build an interactive knowledge graph.
+
+Represent algorithms and concepts as nodes.
+
+Connect them through relationships such as:
+
+- Based on.
+- Uses.
+- Derived from.
+- Related to.
+- Replaces.
+- Vulnerable to.
+- Depends on.
+
+Example:
+
+Shor's Algorithm
+    ↓ threatens
+RSA
+    ↓ based on
+Integer Factorization
+
+Grover's Algorithm
+    ↓ impacts
+Symmetric Cryptography
+    ↓ motivates
+Larger Key Sizes
+
+Module-LWE
+    ↓ foundational to
+ML-KEM
+    ↓ standardized by
+NIST FIPS 203
+
+Allow users to click nodes to navigate to their respective pages.
+
+---
+
+# 16. CONTENT MANAGEMENT AND DATA ARCHITECTURE
+
+The platform should be data-driven.
+
+Do not hardcode every algorithm page individually.
+
+Create reusable content models.
+
+Suggested structure:
+
+```text
+src/
+├── app/
+│   ├── page.tsx
+│   ├── algorithms/
+│   ├── mathematics/
+│   ├── cryptography/
+│   ├── post-quantum/
+│   ├── quantum/
+│   ├── complexity/
+│   ├── playground/
+│   ├── learning-paths/
+│   └── compare/
+│
+├── components/
+│   ├── layout/
+│   ├── navigation/
+│   ├── algorithms/
+│   ├── mathematics/
+│   ├── equations/
+│   ├── visualizations/
+│   ├── cryptography/
+│   ├── playground/
+│   ├── graphs/
+│   └── shared/
+│
+├── engines/
+│   ├── math/
+│   ├── number-theory/
+│   ├── sorting/
+│   ├── searching/
+│   ├── graph/
+│   ├── cryptography/
+│   ├── post-quantum/
+│   └── complexity/
+│
+├── workers/
+│
+├── data/
+│   ├── algorithms/
+│   ├── mathematics/
+│   ├── cryptography/
+│   ├── post-quantum/
+│   ├── learning-paths/
+│   └── references/
+│
+├── lib/
+├── hooks/
+├── types/
+└── styles/
+```
+
+Create a reusable algorithm schema.
+
+Example:
+
+```typescript
+interface Algorithm {
+  id: string;
+  name: string;
+  category: string;
+  subcategory: string;
+  description: string;
+  difficulty: "beginner" | "intermediate" | "advanced";
+  prerequisites: string[];
+
+  mathematicalFoundations: {
+    concept: string;
+    equation: string;
+    explanation: string;
+    variables: Record<string, string>;
+  }[];
+
+  complexity: {
+    best: string;
+    average: string;
+    worst: string;
+    space: string;
+  };
+
+  pseudocode: string;
+  implementations: {
+    language: string;
+    code: string;
+  }[];
+
+  applications: string[];
+  limitations: string[];
+  relatedAlgorithms: string[];
+  references: {
+    title: string;
+    url?: string;
+    citation?: string;
+  }[];
+}
+```
+
+Create specialized schemas for:
+- Mathematical concepts.
+- Cryptographic algorithms.
+- Interactive experiments.
+- Learning paths.
+- Standards and specifications.
+
+---
+
+# 17. CONTENT ACCURACY AND RESEARCH REQUIREMENTS
+
+This is an educational and technical reference.
+
+Accuracy is essential.
+
+Follow these rules:
+
+1. Do not invent mathematical equations.
+2. Verify cryptographic algorithms against their specifications.
+3. Cite original academic papers where possible.
+4. Link official NIST standards.
+5. Distinguish standardized algorithms from research proposals.
+6. Identify deprecated and broken cryptographic systems.
+7. Explain security assumptions.
+8. Distinguish educational implementations from production implementations.
+9. Clearly label simplified mathematical demonstrations.
+10. Never present toy cryptographic implementations as secure.
+
+Important references should include:
+
+- NIST FIPS publications.
+- NIST Post-Quantum Cryptography project.
+- IETF RFCs.
+- Original academic papers.
+- University mathematics resources.
+- Official algorithm specifications.
+
+For post-quantum cryptography, maintain a standards status field:
+
+- Standardized.
+- Selected for standardization.
+- Under evaluation.
+- Research proposal.
+- Deprecated.
+- Broken.
+
+Do not assume that every algorithm in a research category is standardized or secure.
+
+---
+
+# 18. ADVANCED FEATURES
+
+After the core platform works, introduce the following features.
+
+## Equation Diff
+
+Compare two mathematical expressions and highlight differences.
+
+## Algorithm Diff
+
+Compare two implementations and show changes in:
+- Operations.
+- Complexity.
+- Memory usage.
+- Mathematical structure.
+
+## Step Inspector
+
+Allow users to inspect every computational step.
+
+## Variable Explorer
+
+Selecting a variable should highlight every place where it is used in an equation or algorithm.
+
+## Formula Builder
+
+Let users construct expressions from mathematical components.
+
+## Algorithm Constructor
+
+Allow users to combine supported operations into simple custom algorithms.
+
+## Benchmarking Lab
+
+Run supported algorithms against configurable datasets.
+
+Measure:
+- Execution time.
+- Operations performed.
+- Memory usage estimates.
+- Scaling behavior.
+
+Clearly label hardware, browser, runtime, and benchmark conditions.
+
+## Export
+
+Support:
+- Markdown.
+- JSON.
+- LaTeX.
+- CSV.
+- SVG diagrams.
+- PNG visualizations.
+
+---
+
+# 19. RESPONSIVE DESIGN
+
+Support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Desktop should receive the full three-column laboratory experience.
+
+Mobile should prioritize:
+- Reading.
+- Mathematical rendering.
+- Simplified visualizations.
+- Collapsible navigation.
+- Touch-friendly controls.
+
+Avoid making complex mathematical editing unusable on smaller screens.
+
+---
+
+# 20. DEVELOPMENT PHASES
+
+Build the application in deliberate phases.
+
+Do not attempt to implement every algorithm at once.
+
+## PHASE 1 — Foundation
+
+Build:
+- Next.js application.
+- Global design system.
+- Sidebar navigation.
+- Homepage.
+- Search interface.
+- Algorithm page template.
+- Mathematical rendering.
+- Data architecture.
+
+Populate with 10 foundational algorithms.
+
+## PHASE 2 — Interactive Mathematics
+
+Build:
+- MathLive editor.
+- Variable manipulation.
+- Matrix editor.
+- Polynomial editor.
+- Modular arithmetic calculator.
+- Mathematical graphing.
+- Calculation engine.
+
+## PHASE 3 — Algorithm Encyclopedia
+
+Implement:
+- Sorting.
+- Searching.
+- Data structures.
+- Graph algorithms.
+- Complexity explorer.
+
+## PHASE 4 — Cryptography
+
+Implement:
+- AES.
+- RSA.
+- Diffie-Hellman.
+- ECC.
+- Hash functions.
+- Digital signatures.
+
+Build the corresponding laboratories.
+
+## PHASE 5 — Post-Quantum Cryptography
+
+Implement:
+- Lattice mathematics.
+- LWE.
+- Module-LWE.
+- ML-KEM.
+- ML-DSA.
+- FN-DSA.
+- Hash-based cryptography.
+- SLH-DSA.
+- Code-based cryptography.
+
+## PHASE 6 — Advanced Learning Systems
+
+Implement:
+- Knowledge graph.
+- Learning paths.
+- Algorithm comparison.
+- Experiment management.
+- Progress tracking.
+
+## PHASE 7 — Advanced Laboratory
+
+Implement:
+- WASM computation.
+- Rust modules.
+- Advanced visualization.
+- Algorithm constructor.
+- Benchmarking.
+- Export functionality.
+
+---
+
+# 21. INITIAL IMPLEMENTATION REQUIREMENTS
+
+Start by building a polished, functional foundation rather than generating hundreds of empty pages.
+
+The first release must include:
+
+1. Complete homepage.
+2. Complete navigation system.
+3. Search functionality.
+4. Algorithm category explorer.
+5. At least 10 fully documented algorithms.
+6. Interactive sorting laboratory.
+7. Interactive number theory laboratory.
+8. Editable mathematical equations.
+9. Modular arithmetic calculator.
+10. RSA educational laboratory.
+11. AES educational laboratory.
+12. Introductory ML-KEM educational page.
+13. Complexity visualization.
+14. Algorithm comparison interface.
+15. Responsive layout.
+
+Every included demonstration must actually work.
+
+Do not create buttons that do nothing.
+
+Do not create placeholder visualizations.
+
+Do not create mathematical inputs that cannot recalculate their outputs.
+
+Use reusable components so additional algorithms can be added through structured content rather than rewriting the interface.
+
+---
+
+# 22. FINAL PRODUCT STANDARD
+
+The finished product should feel like a serious computer science research and educational platform.
+
+It should be useful to:
+
+- Computer science students.
+- Software engineers.
+- Cryptography researchers.
+- Security engineers.
+- Mathematics enthusiasts.
+- Algorithm designers.
+- Quantum computing researchers.
+
+The platform should make complex subjects approachable without sacrificing technical depth.
+
+A beginner should be able to understand what an algorithm does.
+
+An advanced engineer should be able to inspect the underlying mathematics and computational mechanics.
+
+A researcher should be able to compare algorithms, inspect their specifications, and experiment with mathematical parameters.
+
+**The defining feature of Algorithm Atlas is that every concept should be explorable, every supported equation should be manipulatable, and every algorithm should be understandable from its mathematical foundations through its actual implementation.**
+
+Build it as a coherent, extensible platform rather than a collection of disconnected educational pages.
+
+---
+
+## A few additional ideas I'd strongly recommend
+
+There are three features that could make this substantially more interesting than a conventional algorithm encyclopedia.
+
+**1. Mathematical dependency explorer**
+
+Imagine clicking on ML-KEM and seeing its entire mathematical dependency chain:
+
+`Finite Fields → Polynomial Rings → Lattice Theory → LWE → Module-LWE → ML-KEM`
+
+Click any component and explore its equations, operations, and demonstrations. This makes learning advanced cryptography much easier.
+
+**2. Equation manipulation laboratory**
+
+This is probably the most important feature. Don't limit editing to changing numerical inputs. Let users manipulate actual expressions.
+
+For example:
+
+\[
+b = As + e \pmod q
+\]
+
+A user could select \(A\), \(s\), \(e\), or \(q\), modify them, and immediately see how the resulting vector changes.
+
+Eventually, support polynomial expressions, matrix operations, finite fields, and symbolic transformations.
+
+**3. Algorithm visual comparison**
+
+Let someone run AES, ChaCha20, SHA-256, SHA-3, and other algorithms side by side, examining their internal structures and operations.
+
+This could become an excellent resource for understanding why different algorithms are designed differently.
+
+### My recommended technology choices
+
+| Component | Technology |
+|---|---|
+| Framework | Next.js 16 |
+| Language | TypeScript |
+| UI | Tailwind + shadcn/ui |
+| Equations | KaTeX |
+| Editable equations | MathLive |
+| Numerical calculations | mathjs |
+| Symbolic mathematics | nerdamer |
+| Graph visualization | D3.js |
+| Flow diagrams | React Flow |
+| Mathematical plotting | Plotly.js |
+| High-performance computing | Rust + WebAssembly |
+| Background computation | Web Workers |
+| Content | MDX + structured JSON |
+
+**One architectural decision I'd emphasize:** Keep the mathematical calculation engine separate from the UI. Each algorithm should expose a reusable computational implementation, which can power its interactive page, playground, comparison engine, and visualizations. That way, adding 100 more algorithms doesn't mean building 100 completely different interfaces.
