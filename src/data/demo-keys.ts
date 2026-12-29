@@ -1,0 +1,2 @@
+// Every `demo` key an algorithm may use. components/demos.tsx maps each one to a laboratory, and the build checks both sides.
+export const DEMO_KEYS = ["sorting-lab", "sorting:bubble-sort", "sorting:insertion-sort", "sorting:merge-sort", "sorting:quick-sort", "binary-search", "graph:bfs", "graph:dijkstra", "number-theory:euclid", "number-theory:modpow", "number-theory:sieve", "rsa", "aes", "mlkem"];

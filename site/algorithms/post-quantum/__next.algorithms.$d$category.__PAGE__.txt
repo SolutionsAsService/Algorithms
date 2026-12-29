@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0ruu9oxuayoel.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:"/_next/static/chunks/2zmlqfrpeq4d9.js"
+d:"/_next/static/chunks/0uk34ljcrbm0e.js"
+e:I[22016,["$3","$c","$d"],""]
+f:I[97367,["$3"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3"],"$15"]
+17:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap","data-hue":"pink","children":[["$","p",null,{"className":"crumb","children":["$","$Le",null,{"href":"/algorithms","children":"Algorithms"}]}],["$","p",null,{"className":"eyebrow","children":"Post-quantum"}],["$","h1",null,{"children":"Post-quantum cryptography"}],["$","p",null,{"className":"lede","children":"Cryptography designed to resist quantum computers, organised by the mathematics it rests on."}],"$undefined",["$","h2",null,{"children":"Documented algorithms"}],["$","div",null,{"className":"cards","children":[["$","$Le","ml-kem",{"className":"card","href":"/algorithms/post-quantum/ml-kem","children":[["$","h3",null,{"children":"ML-KEM (Module-Lattice Key Encapsulation)"}],["$","p",null,{"children":"The NIST standard for agreeing a secret key in the face of quantum computers, built on noisy linear algebra over polynomials."}],["$","div",null,{"className":"pills","children":[["$","span",null,{"className":"pill","data-tone":"hue","children":"advanced"}],["$","span",null,{"className":"pill","data-tone":"good","children":"Standardized"}]]}]]}]]}],["$","h2",null,{"children":"Planned"}],["$","p",null,{"className":"muted","children":"These are on the roadmap and have no page yet:"}],["$","ul",null,{"className":"plain","children":[["$","li","ML-DSA (FIPS 204)",{"children":"ML-DSA (FIPS 204)"}],["$","li","SLH-DSA (FIPS 205)",{"children":"SLH-DSA (FIPS 205)"}],["$","li","FN-DSA",{"children":"FN-DSA"}],["$","li","Merkle signatures, XMSS, LMS",{"children":"Merkle signatures, XMSS, LMS"}],["$","li","Classic McEliece, BIKE, HQC",{"children":"Classic McEliece, BIKE, HQC"}],["$","li","UOV",{"children":"UOV"}],["$","li","SIDH and SIKE (broken)",{"children":"SIDH and SIKE (broken)"}],["$","li","Shor's and Grover's algorithms",{"children":"Shor's and Grover's algorithms"}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2zmlqfrpeq4d9.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0uk34ljcrbm0e.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"category","t":"d","k":"post-quantum","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"algorithms","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Post-quantum cryptography · Algorithm Atlas"}],["$","meta","1",{"name":"description","content":"Cryptography designed to resist quantum computers, organised by the mathematics it rests on."}],["$","meta","2",{"property":"og:title","content":"Algorithm Atlas"}],["$","meta","3",{"property":"og:description","content":"An interactive laboratory for algorithms, mathematics and cryptography."}],["$","meta","4",{"property":"og:url","content":"https://algorithms.shadw.app"}],["$","meta","5",{"property":"og:image","content":"https://algorithms.shadw.app/og.png"}],["$","meta","6",{"property":"og:image:width","content":"1200"}],["$","meta","7",{"property":"og:image:height","content":"630"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Algorithm Atlas"}],["$","meta","11",{"name":"twitter:description","content":"An interactive laboratory for algorithms, mathematics and cryptography."}],["$","meta","12",{"name":"twitter:image","content":"https://algorithms.shadw.app/og.png"}],["$","link","13",{"rel":"icon","href":"/favicon.svg"}],["$","$L17","14",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$8"}},"u":"$@19","b":"vrj4P62IXoBMTjjQOirTL"}
+11:null
+19:true
+8:300
+8:C
+a:"$undefined"
+6:"$undefined"
+18:"$undefined"
+12:"$undefined"

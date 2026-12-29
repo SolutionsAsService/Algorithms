@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/2755bfnz-7ix4.css","style"]
+:HC["/",""]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"euclidean-algorithm","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"category","t":"d","k":"number-theory","s":[]},"h":393312,"c":"$Q3"}]]
+1:[["children",{"s":"algorithms","h":262208,"c":"$Q2"}]]
+0:{"b":"vrj4P62IXoBMTjjQOirTL","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

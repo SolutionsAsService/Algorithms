@@ -1,0 +1,11 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+site/types/
+site/cache/
+site/dev/
+site/server/
+site/diagnostics/
+site/trace*
+site/*.json.bak
